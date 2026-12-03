@@ -50,6 +50,12 @@ function Scraping() {
     }
   };
 
+  const handleLogout = () => {
+    localStorage.removeItem("token");
+    localStorage.removeItem("user");
+    navigate("/");
+};
+
   return (
     <div className="scraping-page">
 
@@ -58,7 +64,10 @@ function Scraping() {
         <div className="brand">
           <Globe size={28} />
           <h2>WebScraper</h2>
-        </div>
+        </div> 
+          <button onClick={handleLogout} className="logout-button">
+              Logout
+               </button>
 
         <button
           className="history-button"
@@ -67,6 +76,8 @@ function Scraping() {
           <History size={18} />
           History
         </button>
+
+       
       </header>
 
       
