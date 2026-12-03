@@ -827,3 +827,12 @@
 .logout-button:hover {
     background-color: #b91c1c;
 }
+
+.message-box{
+  color: green;
+  font-size:14px;
+  font-weight:600;
+  display: block;
+  margin-top: 10px;
+
+}

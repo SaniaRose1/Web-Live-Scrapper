@@ -6,6 +6,7 @@ const Authentication = () => {
  const [name, setName] = useState('');
  const [email, setEmail] = useState('');
  const [password, setPassword] = useState('');
+ const [message, setMessage] = useState('');
  const navigate = useNavigate();
 
 
@@ -27,6 +28,7 @@ async function register() {
   console.log(result);
   if(result.ok){
     console.log("Registration Successful");
+    setMessage("Registration Successful. Please login.");
   }
 }
 catch(error){
@@ -147,6 +149,7 @@ async function login() {
       </div>
 
     </div>
+    {message && <span className="message-box">{message}</span>}
   </div>
 );
 };
